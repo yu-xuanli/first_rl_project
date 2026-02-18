@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+outputs/
+logs/
+data/
+checkpoints/
+*.parquet    # 如果你刚才讨论的 Parquet 数据很大，记得屏蔽
+*.pth
+*.pt
+.env
